@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mobile Accessories Store</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Light Theme */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f5f5f5;
+}
+
+/* Dark Theme */
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+/* Apply Theme */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+}
+
+/* Theme Button */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Reviews Section */
+.reviews {
+  margin: 20px;
+  padding: 15px;
+  background: var(--card-bg);
+  border-radius: 10px;
+}
+
+.review {
+  border-bottom: 1px solid gray;
+  padding: 10px 0;
+}
+
+.review:last-child {
+  border-bottom: none;
+}
+
+.stars {
+  color: gold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Theme Toggle Button -->
+<button class="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<header>
+<h1>NextGen Accessories</h1>
+<p>Your One Stop Mobile Shop</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="offers.html">Offers</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Login</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>Welcome to Our Store</h2>
+<p>Best quality mobile accessories at affordable prices.</p>
+
+<div class="card">
+<img src="case.jpg">
+<h3>Phone Cases</h3>
+<a href="cases.html"><button>Shop Now</button></a>
+</div>
+
+<div class="card">
+<img src="chargers.jpg">
+<h3>Chargers</h3>
+<a href="chargers.html"><button>Shop Now</button></a>
+</div>
+
+<div class="card">
+<img src="earphone.jpg">
+<h3>Earphones</h3>
+<a href="earphones.html"><button>Shop Now</button></a>
+</div>
+
+</div>
+
+<!-- ⭐ Customer Reviews Section -->
+<div class="reviews">
+<h2>Customer Reviews</h2>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐⭐</p>
+<p>"Amazing quality products at low price. Very satisfied!"</p>
+<p>- Arjun</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐</p>
+<p>"Fast delivery and good packaging."</p>
+<p>- Priya</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐⭐</p>
+<p>"Best mobile accessories store I found online."</p>
+<p>- Rahul</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐</p>
+<p>"Chargers are really fast and durable."</p>
+<p>- Sneha</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐⭐</p>
+<p>"Earphones sound quality is excellent!"</p>
+<p>- Vikram</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐</p>
+<p>"Affordable prices and nice designs."</p>
+<p>- Divya</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐⭐</p>
+<p>"Website is simple and easy to use."</p>
+<p>- Karthik</p>
+</div>
+
+<div class="review">
+<p class="stars">⭐⭐⭐⭐</p>
+<p>"Good experience overall."</p>
+<p>- Meena</p>
+</div>
+
+</div>
+
+<footer>
+© NextGen Accessories Store
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+
+  let btn = document.querySelector(".theme-btn");
+
+  if (document.body.classList.contains("dark-mode")) {
+    btn.innerText = "☀️ Light Mode";
+  } else {
+    btn.innerText = "🌙 Dark Mode";
+  }
+}
+</script>
+
+</body>
+</html>

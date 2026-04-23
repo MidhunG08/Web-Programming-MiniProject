@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Offers</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Light Theme */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f5f5f5;
+  --accent: #ff4d00;
+}
+
+/* Dark Theme */
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+/* Apply Theme */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial;
+}
+
+/* Offer Box */
+.offer-box {
+  background-color: var(--card-bg);
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+  border-left: 6px solid var(--accent);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.offer-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+}
+
+/* Links styling */
+.offer-box a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+  display: block;
+}
+
+/* Animated heading */
+h2 {
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px var(--accent);
+  }
+  to {
+    text-shadow: 0 0 15px var(--accent);
+  }
+}
+
+/* Theme Button */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<button class="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<header>
+<h1>Special Offers</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="offers.html">Offers</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Login</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<h2>🔥 Today’s Deals</h2>
+
+<div class="offer-box">
+<a href="cases.html">🎉 Buy 1 Get 1 Free on Phone Cases</a>
+</div>
+
+<div class="offer-box">
+<a href="powerbanks.html">⚡ 20% Discount on Power Banks</a>
+</div>
+
+<div class="offer-box">
+<a href="earphones.html">💥 Flat ₹200 off on Earphones</a>
+</div>
+
+</div>
+
+<footer>
+© NextGen Accessories Store
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+
+  let btn = document.querySelector(".theme-btn");
+
+  if (document.body.classList.contains("dark-mode")) {
+    btn.innerText = "☀️ Light Mode";
+  } else {
+    btn.innerText = "🌙 Dark Mode";
+  }
+}
+</script>
+
+</body>
+</html>

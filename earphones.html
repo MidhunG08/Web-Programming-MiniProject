@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Earphones</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Theme Colors */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f5f5f5;
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+}
+
+del {
+  color: gray;
+  margin-right: 8px;
+}
+
+strong {
+  color: green;
+}
+
+#message {
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Theme Button */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<button class="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<header><h1>Earphones</h1></header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cases.html">Cases</a>
+<a href="chargers.html">Chargers</a>
+<a href="earphones.html">Earphones</a>
+<a href="powerbanks.html">Power Banks</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="wired earphone.jpg">
+<h3>Wired Earphones</h3>
+
+<!-- Price -->
+<p><del>₹499</del> <strong>₹299</strong></p>
+
+<!-- Rating -->
+<p>⭐ 4.2 / 5</p>
+
+<!-- Quantity -->
+<label>Quantity:</label>
+<select>
+  <option>1</option>
+  <option>2</option>
+  <option>3</option>
+  <option>4</option>
+  <option>5</option>
+</select>
+
+<br><br>
+<button onclick="orderSuccess()">Buy Now</button>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="bluetooth.jpg">
+<h3>Bluetooth Earbuds</h3>
+
+<!-- Price -->
+<p><del>₹1799</del> <strong>₹1199</strong></p>
+
+<!-- Rating -->
+<p>⭐ 4.5 / 5</p>
+
+<!-- Quantity -->
+<label>Quantity:</label>
+<select>
+  <option>1</option>
+  <option>2</option>
+  <option>3</option>
+  <option>4</option>
+  <option>5</option>
+</select>
+
+<br><br>
+<button onclick="orderSuccess()">Buy now</button>
+<button>Add to Cart</button>
+</div>
+
+<!-- Message -->
+<p id="message"></p>
+
+</div>
+
+<footer>Enjoy Music</footer>
+
+<script>
+function orderSuccess() {
+  document.getElementById("message").innerText = "Order placed successfully!";
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+
+  let btn = document.querySelector(".theme-btn");
+  if (document.body.classList.contains("dark-mode")) {
+    btn.innerText = "☀️ Light Mode";
+  } else {
+    btn.innerText = "🌙 Dark Mode";
+  }
+}
+</script>
+
+</body>
+</html>

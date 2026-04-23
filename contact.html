@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Light Theme */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f5f5f5;
+}
+
+/* Dark Theme */
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+/* Apply Theme */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial;
+}
+
+/* Container styling */
+.container {
+  background-color: var(--card-bg);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Theme Button */
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #333;
+  color: white;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<button class="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<header>
+<h1>Contact Us</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="offers.html">Offers</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Login</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+<p>Email: support@mobilestore.com</p>
+<p>Phone: +91 9876543210</p>
+<p>Address: Chennai, India</p>
+</div>
+
+<footer>
+© NextGen Accessories Store
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+
+  let btn = document.querySelector(".theme-btn");
+
+  if (document.body.classList.contains("dark-mode")) {
+    btn.innerText = "☀️ Light Mode";
+  } else {
+    btn.innerText = "🌙 Dark Mode";
+  }
+}
+</script>
+
+</body>
+</html>

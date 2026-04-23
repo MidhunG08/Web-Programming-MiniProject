@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Power Banks</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Default (Light Theme) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f5f5f5;
+}
+
+/* Dark Theme */
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+/* Apply Theme */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+}
+
+del {
+  color: gray;
+  margin-right: 8px;
+}
+
+strong {
+  color: green;
+}
+
+#message {
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Toggle Button */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Theme Toggle Button -->
+<button class="theme-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<header><h1>Power Banks</h1></header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cases.html">Cases</a>
+<a href="chargers.html">Chargers</a>
+<a href="earphones.html">Earphones</a>
+<a href="powerbanks.html">Power Banks</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<img src="10000.jpg">
+<h3>10000mAh</h3>
+
+<p><del>₹1599</del> <strong>₹899</strong></p>
+<p>⭐ 4.3 / 5</p>
+
+<label>Quantity:</label>
+<select>
+  <option>1</option>
+  <option>2</option>
+  <option>3</option>
+  <option>4</option>
+  <option>5</option>
+</select>
+
+<br><br>
+<button onclick="orderSuccess()">Buy Now</button>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="20000.jpg">
+<h3>20000mAh</h3>
+
+<p><del>₹2499</del> <strong>₹1499</strong></p>
+<p>⭐ 3.9 / 5</p>
+
+<label>Quantity:</label>
+<select>
+  <option>1</option>
+  <option>2</option>
+  <option>3</option>
+  <option>4</option>
+  <option>5</option>
+</select>
+
+<br><br>
+<button onclick="orderSuccess()">Buy Now</button>
+<button>Add to Cart</button>
+</div>
+
+<p id="message"></p>
+
+</div>
+
+<footer>Unlimited Energy</footer>
+
+<script>
+function orderSuccess() {
+  document.getElementById("message").innerText = "Order placed successfully!";
+}
+
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+
+  let btn = document.querySelector(".theme-btn");
+  if (document.body.classList.contains("dark-mode")) {
+    btn.innerText = "☀️ Light Mode";
+  } else {
+    btn.innerText = "🌙 Dark Mode";
+  }
+}
+</script>
+
+</body>
+</html>
